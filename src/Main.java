@@ -11,7 +11,7 @@ public class Main {
         int clientDeviceYear = 2015;
         if (clientOS == 0 && clientDeviceYear < 2015) {
             System.out.println("Установите облегченную версию приложения для iOS по ссылке ");
-        }  else if (clientOS == 1 && clientDeviceYear >= 2015) {
+        } else if (clientOS == 1 && clientDeviceYear >= 2015) {
             System.out.println("Установите облегченную версию приложения для Android по ссылке");
         } else {
             System.out.println("Установите обычную версию приложения по ссылке ");
@@ -59,8 +59,8 @@ public class Main {
             case 11:
                 System.out.println("Сейчас осень");
                 break;
-         default:
-             System.out.println("Попробуйте ввести другое число");
-         }
+            default:
+                System.out.println("Попробуйте ввести другое число");
         }
     }
+}
