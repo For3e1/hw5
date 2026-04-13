@@ -11,12 +11,10 @@ public class Main {
         int clientDeviceYear = 2015;
         if (clientOS == 0 && clientDeviceYear < 2015) {
             System.out.println("Установите облегченную версию приложения для iOS по ссылке ");
-        } else if (clientOS == 0 && clientDeviceYear >= 2015) {
-            System.out.println("Установите версию приложения для iOS по ссылке ");
-        } else if ( clientOS == 1 && clientDeviceYear < 2015) {
-            System.out.println("Установите версию приложения для Android по ссылке ");
-        } else if (clientOS == 1 && clientDeviceYear >= 2015) {
+        }  else if (clientOS == 1 && clientDeviceYear >= 2015) {
             System.out.println("Установите облегченную версию приложения для Android по ссылке");
+        } else {
+            System.out.println("Установите обычную версию приложения по ссылке ");
         }
         System.out.println("Задание 3");
         int year = 2004;
@@ -41,44 +39,28 @@ public class Main {
         System.out.println("Задание 5");
         int monthNumber = 12;
         switch (monthNumber) {
+            case 12:
             case 1:
-                System.out.println("Сейчас зима");
-                break;
             case 2:
                 System.out.println("Сейчас зима");
                 break;
             case 3:
-                System.out.println("Сейчас весна");
-                break;
             case 4:
-                System.out.println("Сейчас весна");
-                break;
             case 5:
                 System.out.println("Сейчас весна");
                 break;
             case 6:
-                System.out.println("Сейчас лето");
-                break;
             case 7:
-                System.out.println("Сейчас лето");
-                break;
             case 8:
                 System.out.println("Сейчас лето");
                 break;
             case 9:
-                System.out.println("Сейчас осень");
-                break;
             case 10:
-                System.out.println("Сейчас осень");
-                break;
             case 11:
                 System.out.println("Сейчас осень");
                 break;
-            case 12:
-                System.out.println("Сейчас зима");
-                break;
-        } if (monthNumber > 12) {
-            System.out.println("Попробуйте ввести другое число");
+         default:
+             System.out.println("Попробуйте ввести другое число");
+         }
         }
     }
-}
